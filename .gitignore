@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Environment files
+.env
+
+# Node
+node_modules/
+dist/
+
+# macOS
+.DS_Store
